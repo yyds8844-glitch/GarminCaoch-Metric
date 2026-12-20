@@ -1,0 +1,114 @@
+{
+  "2026-12-07": {
+    "deep_min": 112.0,
+    "rem_min": 60.0,
+    "light_min": 258.0,
+    "awake_min": 31.0,
+    "total_sleep_min": 429.9,
+    "sleep_stress": 17.0
+  },
+  "2026-12-08": {
+    "deep_min": 131.0,
+    "rem_min": 42.0,
+    "light_min": 194.0,
+    "awake_min": 50.0,
+    "total_sleep_min": 366.0,
+    "sleep_stress": 20.0
+  },
+  "2026-12-09": {
+    "deep_min": 104.0,
+    "rem_min": 56.0,
+    "light_min": 292.0,
+    "awake_min": 2.0,
+    "total_sleep_min": 452.0,
+    "sleep_stress": 14.0
+  },
+  "2026-12-10": {
+    "deep_min": 98.0,
+    "rem_min": 54.0,
+    "light_min": 325.0,
+    "awake_min": 3.0,
+    "total_sleep_min": 476.4,
+    "sleep_stress": 12.0
+  },
+  "2026-12-11": {
+    "deep_min": 127.0,
+    "rem_min": 107.0,
+    "light_min": 265.0,
+    "awake_min": 18.0,
+    "total_sleep_min": 499.0,
+    "sleep_stress": 14.0
+  },
+  "2026-12-12": {
+    "deep_min": 106.0,
+    "rem_min": 91.0,
+    "light_min": 261.0,
+    "awake_min": 57.0,
+    "total_sleep_min": 458.0,
+    "sleep_stress": 21.0
+  },
+  "2026-12-13": {
+    "deep_min": 119.0,
+    "rem_min": 37.0,
+    "light_min": 278.0,
+    "awake_min": 44.0,
+    "total_sleep_min": 434.0,
+    "sleep_stress": 23.0
+  },
+  "2026-12-14": {
+    "deep_min": 87.0,
+    "rem_min": 65.0,
+    "light_min": 285.0,
+    "awake_min": 10.0,
+    "total_sleep_min": 436.6,
+    "sleep_stress": 10.0
+  },
+  "2026-12-15": {
+    "deep_min": 115.0,
+    "rem_min": 39.0,
+    "light_min": 287.0,
+    "awake_min": 22.0,
+    "total_sleep_min": 441.0,
+    "sleep_stress": 14.0
+  },
+  "2026-12-16": {
+    "deep_min": 92.0,
+    "rem_min": 51.0,
+    "light_min": 249.0,
+    "awake_min": 5.0,
+    "total_sleep_min": 392.0,
+    "sleep_stress": 11.0
+  },
+  "2026-12-17": {
+    "deep_min": 113.0,
+    "rem_min": 77.0,
+    "light_min": 213.0,
+    "awake_min": 14.0,
+    "total_sleep_min": 403.0,
+    "sleep_stress": 14.0
+  },
+  "2026-12-18": {
+    "deep_min": 82.0,
+    "rem_min": 33.0,
+    "light_min": 280.0,
+    "awake_min": 45.0,
+    "total_sleep_min": 394.6,
+    "sleep_stress": 12.0
+  },
+  "2026-12-19": {
+    "deep_min": 101.0,
+    "rem_min": 64.0,
+    "light_min": 282.0,
+    "awake_min": 13.0,
+    "total_sleep_min": 447.0,
+    "sleep_stress": 10.0
+  },
+  "2026-12-20": {
+    "deep_min": 118.0,
+    "rem_min": 91.0,
+    "light_min": 277.0,
+    "awake_min": 45.0,
+    "total_sleep_min": 486.0,
+    "sleep_stress": 13.0
+  }
+}

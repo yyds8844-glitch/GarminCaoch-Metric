@@ -1,0 +1,122 @@
+{
+  "latest_run": {
+    "activity_id": "25400902285",
+    "name": "New Territories Running",
+    "start_time_local": "2026-12-15 17:28:30",
+    "date": "2026-12-15",
+    "activity_type": "running",
+    "workout_type": "recovery",
+    "workout_zh": "恢復跑",
+    "distance_km": 3.17,
+    "duration_min": 19.6,
+    "elevation_gain_m": 10.0,
+    "use_gap": false,
+    "avg_speed_ms": 2.704,
+    "avg_pace_str": "6:10",
+    "gap_pace_str": "6:10",
+    "avg_hr": 147.0,
+    "max_hr": 178.0,
+    "aerobic_te": 2.4,
+    "anaerobic_te": 0.0,
+    "te_label": "RECOVERY",
+    "trimp_load": 10.2,
+    "hr_zone_pcts": [
+      55.3,
+      44.7,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hr_z45_pct": 0.0,
+    "pace_cv": 0.122,
+    "raw_ef": 1.104,
+    "gap_ef": 1.104,
+    "weather_adj_ef": 1.106,
+    "beats_per_km": 906.0,
+    "native_running_economy": null,
+    "decoupling_pct": null,
+    "decoupling_valid": false,
+    "decoupling_note": "跑步時間 19.6 min（未滿 20 分鐘），不計算有氧解耦",
+    "avg_cadence": 172.0,
+    "avg_gct_ms": 244.7,
+    "avg_vo_mm": 76.8,
+    "avg_stride_m": 0.93,
+    "avg_power_w": 196.0,
+    "cadence_drift_pct": 0.23,
+    "gct_drift_pct": 2.69,
+    "vo_drift_pct": -5.0,
+    "stride_drift_pct": -9.07,
+    "start_lat": 22.41474,
+    "start_lon": 113.97444,
+    "exclude_reason": "",
+    "weather": {
+      "temp_c": 22.1,
+      "humidity_pct": 66.0,
+      "dew_point_c": 15.4,
+      "heat_penalty_pct": 0.22,
+      "source": "Open-Meteo (forecast)"
+    },
+    "splits": [
+      {
+        "label": "1 km",
+        "distance_m": 1001.8,
+        "duration_s": 327.0,
+        "avg_speed_ms": 3.064,
+        "avg_pace_str": "5:26",
+        "avg_hr": 130.4,
+        "avg_cadence": 184.0,
+        "ef": 1.409
+      },
+      {
+        "label": "2 km",
+        "distance_m": 1000.7,
+        "duration_s": 347.0,
+        "avg_speed_ms": 2.884,
+        "avg_pace_str": "5:47",
+        "avg_hr": 138.1,
+        "avg_cadence": 183.6,
+        "ef": 1.253
+      },
+      {
+        "label": "3 km",
+        "distance_m": 997.6,
+        "duration_s": 437.0,
+        "avg_speed_ms": 2.283,
+        "avg_pace_str": "7:18",
+        "avg_hr": 161.6,
+        "avg_cadence": 163.0,
+        "ef": 0.848
+      }
+    ],
+    "splits_kind": "km",
+    "quality_score": 89,
+    "pros": [
+      "強度紀律佳，Zone 4–5 僅佔 0.0%，確實達成輕鬆恢復目的。",
+      "天氣修正 EF 較對比平均高 +13.7%（同心率下等效配速快 +50.4 秒/km）。"
+    ],
+    "cons": [
+      "各項核心指標皆在健康範圍，維持良好恢復節奏即可。"
+    ]
+  },
+  "comparison": {
+    "scope": "過去同類型（恢復跑，已放寬距離限制）",
+    "count": 1,
+    "avg_dist_km": 2.46,
+    "avg_pace": "8:34",
+    "avg_hr": 146.0,
+    "avg_ef": 0.973,
+    "best_ef": 0.973,
+    "avg_beats_per_km": 1250.3,
+    "avg_decoupling": null,
+    "avg_cadence": 116.0,
+    "avg_gct_ms": 288.4,
+    "avg_load": 13.4,
+    "ef_delta_pct": 13.67,
+    "pace_gain_sec_per_km": 50.4,
+    "dates": [
+      "2026-12-07"
+    ]
+  },
+  "main_runs_count": 4,
+  "excluded_runs_count": 7
+}

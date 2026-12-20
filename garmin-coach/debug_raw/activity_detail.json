@@ -1,0 +1,137 @@
+{
+  "activityId": 25129592757,
+  "activityUUID": {
+    "uuid": "867e791c-0198-4cd9-abe4-4bccfd48cd9e"
+  },
+  "activityName": "放鬆與專注(短)",
+  "userProfileId": 153289588,
+  "isMultiSportParent": false,
+  "activityTypeDTO": {
+    "typeId": 164,
+    "typeKey": "breathwork",
+    "parentTypeId": 4
+  },
+  "eventTypeDTO": {
+    "typeId": 9,
+    "typeKey": "uncategorized"
+  },
+  "accessControlRuleDTO": {
+    "typeId": 2,
+    "typeKey": "private"
+  },
+  "timeZoneUnitDTO": {
+    "timeZone": "Asia/Hong_Kong"
+  },
+  "metadataDTO": {
+    "isOriginal": true,
+    "fileFormat": {
+      "formatId": 7,
+      "formatKey": "fit"
+    },
+    "lastUpdateDate": "2026-11-19T11:35:08.0",
+    "uploadedDate": "2026-11-19T11:35:08.0",
+    "videoUrl": null,
+    "userInfoDto": {
+      "userProfilePk": 153289588,
+      "displayname": "955f6e2b-e7e2-4245-8719-2f26e172c634",
+      "fullname": "Benson Chan",
+      "profileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49c69a88-cba7-4afb-87d9-99f2e5a1f80e-prof.png",
+      "profileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49c69a88-cba7-4afb-87d9-99f2e5a1f80e-prfr.png",
+      "profileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49c69a88-cba7-4afb-87d9-99f2e5a1f80e-prth.png"
+    },
+    "childIds": [],
+    "childActivityTypes": [],
+    "sensors": null,
+    "activityImages": [],
+    "manufacturer": "GARMIN",
+    "lapCount": 77,
+    "eBikeMaxAssistModes": null,
+    "eBikeBatteryUsage": null,
+    "eBikeBatteryRemaining": null,
+    "eBikeAssistModeInfoDTOList": null,
+    "hasRunPowerWindData": null,
+    "calendarEventInfo": null,
+    "hasMultiDayActivities": false,
+    "runPowerWindDataEnabled": null,
+    "trimmed": false,
+    "autoCalcCalories": false,
+    "favorite": false,
+    "elevationCorrected": false,
+    "manualActivity": false,
+    "personalRecord": false,
+    "gcj02": false
+  },
+  "summaryDTO": {
+    "startTimeLocal": "2026-11-19T19:29:17.0",
+    "startTimeGMT": "2026-11-19T11:29:17.0",
+    "duration": 334.0,
+    "movingDuration": 0.0,
+    "elapsedDuration": 334.0,
+    "averageHR": 60.0,
+    "maxHR": 78.0,
+    "minHR": 51.0,
+    "averageTemperature": 32.16766467065868,
+    "maxTemperature": 34.0,
+    "minTemperature": 31.0,
+    "trainingEffect": 0.0,
+    "anaerobicTrainingEffect": 0.0,
+    "aerobicTrainingEffectMessage": "NO_AEROBIC_BENEFIT_18",
+    "anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+    "waterEstimated": 34.0,
+    "minRespirationRate": 4.0,
+    "maxRespirationRate": 12.0,
+    "avgRespirationRate": 6.019999980926514,
+    "trainingEffectLabel": "UNKNOWN",
+    "minActivityLapDuration": 4.0,
+    "startStress": 29.0,
+    "endStress": 42.0,
+    "differenceStress": 13.0,
+    "avgStress": 25.0,
+    "maxStress": 42.0,
+    "differenceBodyBattery": 0
+  },
+  "splitSummaries": [
+    {
+      "duration": 30.0,
+      "movingDuration": 0.0,
+      "averageHR": 58.0,
+      "maxHR": 62.0,
+      "averageTemperature": 32.0,
+      "maxTemperature": 32.0,
+      "minTemperature": 31.0,
+      "totalExerciseReps": 0,
+      "avgStress": 22.0,
+      "maxStress": 29.0,
+      "splitType": "INTERVAL_WARMUP",
+      "noOfSplits": 1
+    },
+    {
+      "duration": 152.0,
+      "movingDuration": 0.0,
+      "averageHR": 61.0,
+      "maxHR": 78.0,
+      "averageTemperature": 32.0,
+      "maxTemperature": 34.0,
+      "minTemperature": 32.0,
+      "totalExerciseReps": 0,
+      "avgStress": 25.0,
+      "maxStress": 39.0,
+      "splitType": "INTERVAL_ACTIVE",
+      "noOfSplits": 38
+    },
+    {
+      "duration": 151.991,
+      "movingDuration": 0.0,
+      "averageHR": 60.0,
+      "maxHR": 71.0,
+      "averageTemperature": 32.0,
+      "maxTemperature": 34.0,
+      "minTemperature": 32.0,
+      "totalExerciseReps": 0,
+      "avgStress": 25.0,
+      "maxStress": 42.0,
+      "splitType": "INTERVAL_RECOVERY",
+      "noOfSplits": 38
+    }
+  ]
+}

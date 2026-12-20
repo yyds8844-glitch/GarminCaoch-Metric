@@ -1,0 +1,101 @@
+[
+  {
+    "activityId": 25129592757,
+    "activityName": "放鬆與專注(短)",
+    "startTimeLocal": "2026-11-19 19:29:17",
+    "startTimeGMT": "2026-11-19 11:29:17",
+    "activityType": {
+      "typeId": 164,
+      "typeKey": "breathwork",
+      "parentTypeId": 4
+    },
+    "eventType": {
+      "typeId": 9,
+      "typeKey": "uncategorized"
+    },
+    "isFavorite": false,
+    "isPR": false,
+    "isAutoCalcCalories": false,
+    "isParent": false,
+    "duration": 334.0,
+    "elapsedDuration": 334.0,
+    "movingDuration": 0.0,
+    "hasImages": false,
+    "ownerId": 153289588,
+    "ownerDisplayName": "955f6e2b-e7e2-4245-8719-2f26e172c634",
+    "ownerFullName": "Benson Chan",
+    "ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49c69a88-cba7-4afb-87d9-99f2e5a1f80e-prth.png",
+    "ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49c69a88-cba7-4afb-87d9-99f2e5a1f80e-prfr.png",
+    "ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49c69a88-cba7-4afb-87d9-99f2e5a1f80e-prof.png",
+    "averageHR": 60.0,
+    "maxHR": 78.0,
+    "privacy": {
+      "typeId": 2,
+      "typeKey": "private"
+    },
+    "hasVideo": false,
+    "beginTimestamp": 1795087757000,
+    "sportTypeId": 10,
+    "aerobicTrainingEffect": 0.0,
+    "anaerobicTrainingEffect": 0.0,
+    "minTemperature": 31.0,
+    "maxTemperature": 34.0,
+    "isElevationCorrected": false,
+    "isDecoDive": false,
+    "summarizedDiveInfo": {
+      "summarizedDiveGases": []
+    },
+    "manufacturer": "GARMIN",
+    "lapCount": 77,
+    "waterEstimated": 34.0,
+    "minRespirationRate": 4.0,
+    "maxRespirationRate": 12.0,
+    "avgRespirationRate": 6.019999980926514,
+    "trainingEffectLabel": "UNKNOWN",
+    "minActivityLapDuration": 4.0,
+    "avgStress": 25.0,
+    "startStress": 29.0,
+    "endStress": 42.0,
+    "differenceStress": 13.0,
+    "maxStress": 42.0,
+    "aerobicTrainingEffectMessage": "NO_AEROBIC_BENEFIT_18",
+    "anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+    "splitSummaries": [
+      {
+        "noOfSplits": 1,
+        "duration": 30.0,
+        "splitType": "INTERVAL_WARMUP",
+        "avgStress": 22.0
+      },
+      {
+        "noOfSplits": 38,
+        "duration": 152.0,
+        "splitType": "INTERVAL_ACTIVE",
+        "avgStress": 24.0
+      },
+      {
+        "noOfSplits": 38,
+        "duration": 151.99099731445312,
+        "splitType": "INTERVAL_RECOVERY",
+        "avgStress": 24.0
+      }
+    ],
+    "isManualActivity": false,
+    "differenceBodyBattery": 0,
+    "hrTimeInZone_1": 0.0,
+    "hrTimeInZone_2": 0.0,
+    "hrTimeInZone_3": 0.0,
+    "hrTimeInZone_4": 0.0,
+    "hrTimeInZone_5": 0.0,
+    "endTimeGMT": "2026-11-19 11:34:51",
+    "qualifyingDive": false,
+    "activityUUID": "867e791c-0198-4cd9-abe4-4bccfd48cd9e",
+    "pr": false,
+    "manualActivity": false,
+    "parent": false,
+    "decoDive": false,
+    "elevationCorrected": false,
+    "autoCalcCalories": false,
+    "favorite": false
+  }
+]

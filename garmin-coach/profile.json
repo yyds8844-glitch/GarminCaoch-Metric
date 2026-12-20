@@ -1,0 +1,23 @@
+{
+  "sex": "M",
+  "age": 16,
+  "height_cm": 168.0,
+  "weight_kg": 51.0,
+  "max_hr": 216,
+  "resting_hr": null,
+  "sensor_position": "chest",
+  "garmin_predictions": {
+    "5k": "20:37",
+    "10k": "45:36",
+    "21.1k": "1:44:24",
+    "42.2k": "3:54:50"
+  },
+  "personal_bests": {
+    "1500m": "",
+    "3000m": "",
+    "5k": "",
+    "10k": "",
+    "21.1k": "",
+    "42.2k": ""
+  }
+}

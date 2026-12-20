@@ -1,0 +1,32 @@
+[
+  {
+    "generic": {
+      "calendarDate": "2026-11-26",
+      "vo2MaxPreciseValue": 55.2,
+      "vo2MaxValue": 55.0,
+      "sport": "RUNNING",
+      "subSport": "TRACK"
+    },
+    "cycling": null
+  },
+  {
+    "generic": {
+      "calendarDate": "2026-11-27",
+      "vo2MaxPreciseValue": 54.2,
+      "vo2MaxValue": 54.0,
+      "sport": "RUNNING",
+      "subSport": "GENERIC"
+    },
+    "cycling": null
+  },
+  {
+    "generic": {
+      "calendarDate": "2026-12-01",
+      "vo2MaxPreciseValue": 54.3,
+      "vo2MaxValue": 54.0,
+      "sport": "RUNNING",
+      "subSport": "GENERIC"
+    },
+    "cycling": null
+  }
+]
